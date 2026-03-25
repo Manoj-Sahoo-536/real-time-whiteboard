@@ -1,0 +1,5 @@
+{
+  "name": "Real-Time Whiteboard",
+  "description": "A multi-user real-time collaborative whiteboard with drawing tools.",
+  "requestFramePermissions": []
+}
