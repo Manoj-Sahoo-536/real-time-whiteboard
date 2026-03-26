@@ -1,1 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Playfair+Display:wght@400;600&family=Roboto:wght@400;600&display=swap');
 @import "tailwindcss";
+
+.glass-select {
+	color-scheme: dark;
+}
+
+.glass-select option {
+	background: #0b1220;
+	color: #e2e8f0;
+}
+
+.glass-select option:checked {
+	background: #1e3a8a;
+	color: #ffffff;
+}
